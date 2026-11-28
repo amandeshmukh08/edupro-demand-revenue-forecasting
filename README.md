@@ -38,7 +38,7 @@ No missing values, duplicates or orphan IDs. 38 of 60 courses are free, so 64% o
 | Baseline (3-month average) | 3.17 | 4.08 | -0.238 |
 | Linear Regression | 2.94 | 3.81 | -0.079 |
 | Random Forest | 2.94 | 3.80 | -0.074 |
-| XGBoost | _add from your notebook_ | | |
+| XGBoost | 3.15 | 3.99 | -0.184 |
 
 - Models cut MAE by about 7% against the baseline, but **R² stays below zero**: month-to-month demand for a single course is close to random in this data.
 - **Revenue forecast works at total level.** Oct–Dec revenue: actual 227.2K vs predicted 228.9K (+0.7%). The three largest categories are within about 7%; small categories vary more (for example Digital Marketing).
