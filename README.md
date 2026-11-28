@@ -40,7 +40,7 @@ No missing values, duplicates or orphan IDs. 38 of 60 courses are free, so 64% o
 | Random Forest | 2.94 | 3.80 | -0.074 |
 | XGBoost | 3.15 | 3.99 | -0.184 |
 
-- Models cut MAE by about 7% against the baseline, but **R² stays below zero**: month-to-month demand for a single course is close to random in this data.
+- Linear Regression and Random Forest cut MAE by about 7% against the baseline; XGBoost barely beats it (3.15 vs 3.17). **R² stays below zero for every model**: month-to-month demand for a single course is close to random in this data.
 - **Revenue forecast works at total level.** Oct–Dec revenue: actual 227.2K vs predicted 228.9K (+0.7%). The three largest categories are within about 7%; small categories vary more (for example Digital Marketing).
 - January 2026 forecast: about 76K revenue and 840 enrollments.
 
@@ -62,20 +62,38 @@ No missing values, duplicates or orphan IDs. 38 of 60 courses are free, so 64% o
 - The data looks synthetic and shows weak patterns; treat forecasts as indicative estimates.
 - Currency is not stated in the dataset.
 
-## Dashboard
-![Overview](<img width="1505" height="842" alt="dashboard_overview" src="https://github.com/user-attachments/assets/feecaf65-f1dc-4eeb-82f9-d63d94a40b2e" />)
-![Forecast](<img width="1502" height="847" alt="dashboard_forecast" src="https://github.com/user-attachments/assets/37235414-5e6e-4ec4-a1a4-5e66ccb85049" />)
+## Power BI dashboard
+![Overview](<img width="1505" height="842" alt="dashboard_overview" src="https://github.com/user-attachments/assets/7221d53d-c7cf-447c-b3a4-246251924f0b" />g)
+![Forecast](<img width="1502" height="847" alt="dashboard_forecast" src="https://github.com/user-attachments/assets/ef2879e7-3bfd-4dde-b4f8-44d3028e8595" />)
+
+## Streamlit app
+A five-page app: overview, course demand explorer (with a demand estimator), revenue forecast, model performance and summary.
+
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+Put the four CSV files from `data/` next to `app.py` in a folder named `data`.
+
+![Streamlit overview](<img width="1527" height="972" alt="streamlit_overview" src="https://github.com/user-attachments/assets/f7639a2c-487d-4dff-820e-1060fcf4c9dd" />)
+![Streamlit forecast](<img width="1702" height="946" alt="streamlit_forecast" src="https://github.com/user-attachments/assets/70e93260-9f02-41ed-b157-2c031c85f9e2" />)
+
+## Documents
+- [Executive summary]([Predictive Modeling for Course Demand and Revenue Forecasting on EduPro.pdf](https://github.com/user-attachments/files/35544696/Predictive.Modeling.for.Course.Demand.and.Revenue.Forecasting.on.EduPro.pdf))
+- [Research paper]([Predictive Modeling for Course Demand and Revenue Forecasting on EduPro (1).pdf](https://github.com/user-attachments/files/35544698/Predictive.Modeling.for.Course.Demand.and.Revenue.Forecasting.on.EduPro.1.pdf))
 
 ## Repository structure
 ```
-├── notebooks/edupro_forecasting.ipynb
-├── data/                 # EduPro_Online_Platform.xlsx and exported CSVs
+├── notebooks/EduPro_Demand_Revenue_Forecasting.ipynb
+├── data/                 # master_data.csv, predictions_oct_dec.csv, category_revenue.csv, jan_forecast.csv
 ├── dashboard/EduPro_Dashboard.pbix
-├── images/
-├── app.py                # optional Streamlit app (streamlit run app.py)
+├── docs/                 # Executive_Summary.pdf, Research_Paper.pdf
+├── images/               # dashboard and Streamlit screenshots
+├── app.py                # Streamlit app (streamlit run app.py)
 ├── requirements.txt
 └── README.md
 ```
 
 ## Author
-Aman Deshmukh****
+Aman Deshmukh
