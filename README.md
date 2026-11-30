@@ -63,8 +63,8 @@ No missing values, duplicates or orphan IDs. 38 of 60 courses are free, so 64% o
 - Currency is not stated in the dataset.
 
 ## Power BI dashboard
-![Overview](<img width="1505" height="842" alt="dashboard_overview" src="https://github.com/user-attachments/assets/7221d53d-c7cf-447c-b3a4-246251924f0b" />g)
-![Forecast](<img width="1502" height="847" alt="dashboard_forecast" src="https://github.com/user-attachments/assets/ef2879e7-3bfd-4dde-b4f8-44d3028e8595" />)
+![Overview](images/dashboard_overview.png)
+![Forecast](images/dashboard_forecast.png)
 
 ## Streamlit app
 A five-page app: overview, course demand explorer (with a demand estimator), revenue forecast, model performance and summary.
@@ -76,12 +76,12 @@ streamlit run app.py
 
 Put the four CSV files from `data/` next to `app.py` in a folder named `data`.
 
-![Streamlit overview](<img width="1527" height="972" alt="streamlit_overview" src="https://github.com/user-attachments/assets/f7639a2c-487d-4dff-820e-1060fcf4c9dd" />)
-![Streamlit forecast](<img width="1702" height="946" alt="streamlit_forecast" src="https://github.com/user-attachments/assets/70e93260-9f02-41ed-b157-2c031c85f9e2" />)
+![Streamlit overview](images/streamlit_overview.png)
+![Streamlit forecast](images/streamlit_forecast.png)
 
 ## Documents
-- [Executive summary]([Predictive Modeling for Course Demand and Revenue Forecasting on EduPro.pdf](https://github.com/user-attachments/files/35544696/Predictive.Modeling.for.Course.Demand.and.Revenue.Forecasting.on.EduPro.pdf))
-- [Research paper]([Predictive Modeling for Course Demand and Revenue Forecasting on EduPro (1).pdf](https://github.com/user-attachments/files/35544698/Predictive.Modeling.for.Course.Demand.and.Revenue.Forecasting.on.EduPro.1.pdf))
+- [Executive summary](docs/Executive_Summary.pdf)
+- [Research paper](docs/Research_Paper.pdf)
 
 ## Repository structure
 ```
