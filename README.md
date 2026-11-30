@@ -2,7 +2,7 @@
 
 Predicting how many learners enroll in each course and how much revenue the platform earns, so that course launches, pricing and instructor decisions rest on data instead of intuition.
 
-**Tools:** Python (pandas, scikit-learn, XGBoost), Google Colab, Power BI, Streamlit (optional app)
+**Tools:** Python (pandas, scikit-learn, XGBoost), Google Colab, Power BI, Streamlit
 
 ## Business problem
 EduPro plans its course catalogue on historical intuition. This project builds:
@@ -74,7 +74,7 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Put the four CSV files from `data/` next to `app.py` in a folder named `data`.
+
 
 ![Streamlit overview](images/streamlit_overview.png)
 ![Streamlit forecast](images/streamlit_forecast.png)
